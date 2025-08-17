@@ -1,0 +1,1 @@
+fix ugly zsh colors

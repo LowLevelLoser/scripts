@@ -1,7 +1,7 @@
 #!/bin/sh
 
-RED_BOLD='\033[1;31m'
-RESET='\033[0m'
+#RED_BOLD='\033[1;31m'
+#RESET='\033[0m'
 
 names="${1:-$(cat)}"
 
